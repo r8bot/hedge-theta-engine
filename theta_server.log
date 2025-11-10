@@ -1,0 +1,7 @@
+2025-11-10 17:52:44.452 | INFO     | __main__:<module>:78 - 🚀 Hedge Theta Engine Started
+2025-11-10 17:52:44.452 | INFO     | __main__:socket_server:29 - 📡 Socket server started on port 5555
+2025-11-10 17:52:44.452 | INFO     | __main__:main_loop:70 - 💰 세타 누적수익: 0.50% (이번 +0.50%)
+2025-11-10 17:52:54.457 | INFO     | __main__:main_loop:70 - 💰 세타 누적수익: 1.00% (이번 +0.50%)
+2025-11-10 17:53:01.085 | INFO     | __main__:<module>:78 - 🚀 Hedge Theta Engine Started
+2025-11-10 17:53:01.085 | INFO     | __main__:socket_server:29 - 📡 Socket server started on port 5555
+2025-11-10 17:53:01.086 | INFO     | __main__:main_loop:70 - 💰 세타 누적수익: 0.50% (이번 +0.50%)
